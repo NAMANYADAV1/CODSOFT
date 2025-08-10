@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header.header {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 20px;
+    background: #f4f4f4;
+}
+.about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.skills, .projects, .resume, .contact {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+.skills li {
+    background: #eee;
+    margin: 5px 0;
+    padding: 10px;
+}
+
+.projects {
+    background: #f4f4f4;
+}
+.project-card {
+    background: white;
+    margin: 20px auto;
+    padding: 15px;
+    max-width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.project-card img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.resume a {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.resume a:hover {
+    background: #555;
+}
+
+.contact a {
+    color: #333;
+}
+
+footer.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
